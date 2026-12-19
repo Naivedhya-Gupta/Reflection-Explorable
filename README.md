@@ -3,7 +3,7 @@
 An interactive explorable about how mirrors work. You switch on a laser, bounce it off mirrors,
 and find out why the angles always match.
 
-**Play it:** (put your link here)
+**Play it:** naivedya-gupta.github.io/Reflection-Explorable/
 
 ## What is in it
 
