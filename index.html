@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Why do mirrors reflect light? An Explorable</title>
+    <meta
+      name="description"
+      content="An interactive explorable about why mirrors reflect light: a short tutorial, a sandbox, five puzzles and a level maker."
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Why do mirrors reflect light?</h1>
+      <div id="textBlock" class="prose">
+        <h2 id="stepTitle"></h2>
+        <div id="stepText"></div>
+      </div>
+      <div id="puzzleTabs" class="row" hidden></div>
+      <canvas id="board" width="1400" height="875" aria-label="Laser and mirror board"></canvas>
+      <p id="taskLine" class="task"></p>
+      <div id="controls" class="row">
+        <label>Mirror faces <input id="angleInput" type="number" min="0" max="360" /> °</label
+        ><input id="angleSlider" type="range" min="0" max="359" /><small
+          >Drag a mirror to move it. Drag the dot on its ring to turn it. The angle is the way the
+          silver side points: 0° right, 90° up, 180° left, 270° down.</small
+        >
+        <label id="bumpyLabel" hidden><input id="bumpyBox" type="checkbox" /> Bumpy surface</label>
+        <span id="editTools" hidden
+          ><button id="addMirrorBtn">+ Mirror</button> <button id="addWallBtn">+ Wall</button>
+          <button id="turnWallBtn">Turn wall</button> <button id="deleteBtn">Delete</button></span
+        >
+      </div>
+      <div id="makerPanel" hidden>
+        <label
+          >Mirrors allowed <input id="mirrorCountInput" type="number" min="1" max="6" value="3"
+        /></label>
+        <div id="codeBox" hidden>
+          <p>
+            Solved! Your challenge link is now in the address bar. Copy it and send it to a friend.
+            If the address bar did not change, send them this code instead.
+          </p>
+          <textarea id="codeText" readonly></textarea><button id="copyBtn">Copy code</button>
+        </div>
+      </div>
+      <div id="navBar" class="row">
+        <button id="backBtn">← Back</button><button id="nextBtn" class="primary">Continue →</button
+        ><button id="menuBtn">Menu</button><small id="progress"></small>
+      </div>
+      <section id="menu" hidden>
+        <div class="prose">
+          <h2>You know the rules. Now play.</h2>
+          <p>
+            Light leaves a mirror at the same angle it arrived. That one idea is enough to build
+            puzzles.
+          </p>
+        </div>
+        <div class="cards">
+          <button data-m="sandbox">
+            <b>Sandbox</b>Unlimited mirrors and walls. Build anything you like.
+          </button>
+          <button data-m="puzzles">
+            <b>Challenges</b>Five hard puzzles, from one tricky bounce to a maze.
+          </button>
+          <button data-m="maker">
+            <b>Make a challenge</b>Build a puzzle, solve it, and get a link to send to a friend.
+          </button>
+        </div>
+        <p>Have a friend's challenge?</p>
+        <div class="row">
+          <input id="codeInput" type="text" placeholder="Paste a challenge link or code" /><button
+            id="playBtn"
+          >
+            Play it
+          </button>
+        </div>
+        <p id="codeMessage" class="hint"></p>
+        <p><button id="replayBtn">Replay the tutorial</button></p>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
